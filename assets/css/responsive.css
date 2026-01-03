@@ -1,0 +1,262 @@
+/* Big screen :1200px. */
+@media (min-width: 1200px) and (max-width: 1500px) {
+}
+
+/* Normal screen :992px. */
+@media (min-width: 992px) and (max-width: 1200px) {
+	.hero-content h1 {
+		font-size: 36px;
+	}
+
+	.hero-content {
+		margin-right: -20px;
+	}
+
+	body {
+		font-size: 16px;
+	}
+
+	.box__style {
+		padding: 40px 60px;
+		margin-bottom: 40px;
+	}
+
+	.works__text h1 {
+		font-size: 32px;
+	}
+
+	.works__text a {
+		padding: 16px 28px;
+	}
+
+	.newsLatter__wrapper {
+		padding: 40px;
+	}
+}
+
+/* Tablet screen :768px. */
+@media (min-width: 768px) and (max-width: 991px) {
+	.hero-content h1 {
+		font-size: 36px;
+		margin-bottom: 15px;
+	}
+
+	.hero-content {
+		margin-right: 0;
+	}
+
+	body {
+		font-size: 16px;
+	}
+
+	.box__style {
+		padding: 40px 60px;
+		margin-bottom: 40px;
+	}
+
+	.works__text h1 {
+		font-size: 32px;
+	}
+
+	.works__text a {
+		padding: 16px 28px;
+	}
+
+	.newsLatter__wrapper {
+		padding: 40px;
+	}
+	.hero-img {
+		display: none;
+	}
+
+	.hero-area {
+		padding: 80px 0;
+	}
+	.works__text .works__image {
+		display: block;
+	}
+	.newsLatter__content {
+		text-align: center;
+		margin-bottom: 30px;
+	}
+
+	.newsLatter__content p {
+		margin: auto;
+	}
+
+	.newsLatter__wrapper .mail__box {
+		margin: auto;
+		width: 100%;
+		max-width: 80%;
+	}
+
+	.newsLatter__wrapper .mail__box + .user-joined {
+		margin: auto;
+		margin-top: 13px;
+	}
+
+	.footer-area {
+		text-align: center;
+		padding: 30px 0;
+	}
+	.container {
+		padding: 0 30px;
+	}
+	.hero-content p {
+		margin-bottom: 32px;
+	}
+}
+
+/* small screen :320px. */
+@media (max-width: 767px) {
+	.hero-content h1 {
+		font-size: 32px;
+		margin-bottom: 15px;
+	}
+
+	.hero-content {
+		margin-right: 0;
+	}
+
+	body {
+		font-size: 16px;
+	}
+
+	.box__style {
+		padding: 32px;
+		margin-bottom: 16px;
+		margin-inline-start: -30px;
+		margin-inline-end: -30px;
+	}
+
+	.works__text h1 {
+		font-size: 20px;
+	}
+
+	.works__text a {
+		padding: 16px 28px;
+		display: none;
+	}
+
+	.works__text p {
+		margin: 0;
+	}
+
+	.newsLatter__wrapper {
+		padding: 35px 30px;
+		margin-inline-end: -30px;
+		margin-inline-start: -30px;
+	}
+	.hero-img {
+		display: none;
+	}
+
+	.hero-area {
+		padding: 80px 0;
+	}
+	.works__text .works__image {
+		display: block;
+	}
+
+	.works__image.wi-3 {
+		margin-bottom: -30px;
+		margin-inline-end: -40px;
+	}
+
+	.works__image.wi-2 {
+		margin-top: -20px;
+		margin-bottom: 20px;
+	}
+
+	.works__image.wi-1 {
+		margin-inline-start: -30px;
+		margin-inline-end: -30px;
+		margin-top: -36px;
+	}
+	.newsLatter__content {
+		text-align: center;
+		margin-bottom: 30px;
+	}
+
+	.newsLatter__content p {
+		margin: auto;
+		font-size: 14px;
+	}
+
+	.newsLatter__wrapper .mail__box {
+		margin: auto;
+		width: 100%;
+		max-width: 100%;
+	}
+
+	.newsLatter__wrapper .mail__box + .user-joined {
+		margin: auto;
+		margin-top: 13px;
+	}
+
+	.footer-area {
+		text-align: center;
+		padding: 30px 0;
+	}
+	.container {
+		padding: 0 30px;
+	}
+	.hero-content p {
+		margin-bottom: 0;
+	}
+	.mail__box {
+		max-width: 100%;
+		width: 100%;
+		height: 52px;
+	}
+
+	.user-joined {
+		margin: auto;
+		padding: 0;
+		justify-content: center;
+	}
+
+	h1.work-title {
+		font-size: 16px;
+		text-align: center;
+		margin-bottom: 24px;
+	}
+	.newsLatter__modal h1 {
+		font-size: 20px;
+	}
+	.newsLatter__modal {
+		padding: 80px 24px 50px;
+	}
+	.newsLatter__content h1 {
+		font-size: 20px;
+	}
+}
+
+/* Large Mobile screen :480px. */
+@media only screen and (min-width: 480px) and (max-width: 767px) {
+	.container {
+		width: 450px;
+	}
+}
+
+@media only screen and (max-width: 768px) {
+	.aos-animate {
+		-o-transition-property: none !important;
+		-moz-transition-property: none !important;
+		-ms-transition-property: none !important;
+		-webkit-transition-property: none !important;
+		transition-property: none !important;
+
+		-o-transform: none !important;
+		-moz-transform: none !important;
+		-ms-transform: none !important;
+		-webkit-transform: none !important;
+		transform: none !important;
+
+		-webkit-animation: none !important;
+		-moz-animation: none !important;
+		-o-animation: none !important;
+		-ms-animation: none !important;
+		animation: none !important;
+	}
+}
